@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#000000">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
-<meta name="version" content="1797642640">
+<meta name="version" content="1797643059">
 <script>(function(){var d=document.documentElement;d.classList.add("js");var A={ice:["#8fb8ff","143,184,255"],violet:["#a78bfa","167,139,250"],amber:["#f5b14c","245,177,76"],mono:["#e8e4dc","232,228,220"]};var q=new URLSearchParams(location.search).get("accent");if(q&&!A[q]){q=null;}var a=A[q||"ice"];d.style.setProperty("--hi",a[0]);d.style.setProperty("--hi-rgb",a[1]);window.__accent=q;var i=document.querySelector('link[rel=icon]');addEventListener("DOMContentLoaded",function(){var l=document.querySelector('link[rel=icon]');if(l)l.href="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='#000'/><path d='M8 10l7 6-7 6' fill='none' stroke='"+a[0]+"' stroke-width='3'/><path d='M18 23h7' stroke='"+a[0]+"' stroke-width='3'/></svg>");});})()</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://makhshari.github.io/">
@@ -231,6 +231,24 @@
   .tl .lines path.flow.on { opacity: 1; }
   @media (prefers-reduced-motion: reduce) { .tl .lines path:not(.flow) { stroke-dashoffset: 0; transition: none; } }
   .cite.gpa { cursor: default; } .cite.gpa:hover { transform: none; box-shadow: none; border-color: rgba(var(--hi-rgb),.35); background: rgba(var(--hi-rgb),.06); }
+
+  .achl { list-style: none; border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 6px 20px; }
+  .achl li { display: flex; gap: 14px; align-items: baseline; padding: 13px 0; font-size: 14.5px; line-height: 1.5; color: var(--mut); border-top: 1px solid var(--line); transition: color .2s, transform .25s cubic-bezier(.2,.8,.2,1); }
+  .achl li:first-child { border-top: 0; }
+  .achl li b { color: var(--fg); font-weight: 500; }
+  .achl .mk { flex: none; width: 5px; height: 5px; background: var(--hi); transform: rotate(45deg) translateY(-2px); box-shadow: 0 0 8px rgba(var(--hi-rgb),.7); transition: transform .3s, box-shadow .3s; }
+  .achl li:hover { color: var(--fg); transform: translateX(3px); }
+  .achl li:hover .mk { transform: rotate(225deg) scale(1.5) translateY(-1px); box-shadow: 0 0 12px rgba(var(--hi-rgb),1); }
+  .achl a { display: inline-flex; align-items: center; gap: 6px; margin-left: 6px; color: var(--hi); font-size: 12.5px; text-decoration: none; white-space: nowrap; }
+  .achl a:hover { text-decoration: underline; }
+  .achl a.sp { padding: 1px 9px; border: 1px solid #1db95455; border-radius: 999px; color: #1db954; }
+  .achl a.sp:hover { background: #1db9541a; text-decoration: none; }
+  @media (hover: none) { .achl li:hover { transform: none; } }
+
+  .press { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 7px; font-size: 12px; }
+  .press i { font-style: normal; letter-spacing: .12em; text-transform: uppercase; font-size: 10.5px; color: var(--dim); }
+  .press a { margin: 0; color: var(--mut); font-size: 12px; border-bottom: 1px solid #3a3835; transition: color .2s, border-color .2s; }
+  .press a:hover { color: var(--hi); border-color: var(--hi); text-decoration: none; }
 </style>
 </head>
 <body>
@@ -335,6 +353,26 @@
   </div>
 </section>
 
+<section class="ach">
+  <h2>Achievements</h2>
+  <ul class="achl">
+    <li class="news"><span class="mk"></span><span>Incident commander on Coinbase&rsquo;s public <b>$400M</b> security incident
+      <span class="press"><i>In the news</i>
+        <a href="https://www.bbc.com/news/articles/c80k5plpx8do" target="_blank" rel="noopener">BBC</a>
+        <a href="https://www.bloomberg.com/news/articles/2025-05-16/coinbase-hackers-used-bribery-in-scheme-to-access-customer-data" target="_blank" rel="noopener">Bloomberg</a>
+        <a href="https://fortune.com/2025/05/16/coinbase-data-breach-ransom-sec-investigation/" target="_blank" rel="noopener">Fortune</a>
+        <a href="https://www.theregister.com/2025/05/21/coinbase_confirms_insider_breach_affects/" target="_blank" rel="noopener">The Register</a>
+        <a href="https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extortionists" target="_blank" rel="noopener">Coinbase</a>
+      </span></span></li>
+    <li><span class="mk"></span><span>Two-time <b>Coinbase Performance Excellence Award</b></span></li>
+        <li><span class="mk"></span><span><b>Top 0.2%</b> (rank 550 of 222,000) in Iran&rsquo;s national university entrance exam</span></li>
+    <li><span class="mk"></span><span><b>Top 0.6%</b> (rank 750 of 128,000) in Iran&rsquo;s national foreign languages exam</span></li>
+    <li><span class="mk"></span><span><b>UBC Graduate Fellowship</b></span></li>
+    <li><span class="mk"></span><span>Elected <b>Vice-President</b> of the UBC ECE Graduate Student Society</span></li>
+    <li><span class="mk"></span><span>Drummer for <b>Crows in the Rain</b>: three albums, half a million streams <a class="sp" href="https://open.spotify.com/artist/2Xk3Hc122tA7NeychRuT0u" target="_blank" rel="noopener" aria-label="Crows in the Rain on Spotify"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>Spotify</a></span></li>
+  </ul>
+</section>
+
 <section>
   <h2>Elsewhere</h2>
   <nav class="links" aria-label="Links">
@@ -431,7 +469,7 @@
 (function(){
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   // reveal on scroll
-  var sel='header h1, header .sub, header .loc, header .badges, section > h2, .yoe-m, .card, .links, footer';
+  var sel='header h1, header .sub, header .loc, header .badges, section > h2, .yoe-m, .card, .achl li, .links, footer';
   var els=[].slice.call(document.querySelectorAll(sel)), n=0, lastSec=null;
   els.forEach(function(e){var sec=e.closest('section')||e.closest('header')||e; if(sec!==lastSec){n=0;lastSec=sec;} e.classList.add('rv'); e.style.setProperty('--d',Math.min(n*0.08,0.32)+'s'); n++;});
   if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});}
